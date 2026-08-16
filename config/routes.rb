@@ -645,6 +645,7 @@ Rails.application.routes.draw do
       delete :clear_filter
       get :name_suggestions
       get :filters, to: "transactions/filters#show"
+      patch :columns
     end
 
     member do
